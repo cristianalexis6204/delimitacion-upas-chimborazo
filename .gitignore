@@ -4,6 +4,7 @@
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
+.pytest_cache/
 *.py[cod]
 *$py.class
 *.so
@@ -33,9 +34,8 @@ roads_cache/
 *.rar
 *.7z
 
-# Informes Pesos y Documentos Pesados (> 50 MB)
+# Informes y Entregas PDF (gestionados fuera del repo de codigo)
 *.pdf
-!reportes/Memoria_TFM_*.pdf
 
 # Entornos Virtuales
 venv/
