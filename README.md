@@ -21,7 +21,7 @@
 * **Programa:** Maestría Universitaria en Inteligencia Artificial (Aula Máster IA)
 * **Universidad:** [Universidad Internacional de La Rioja (UNIR)](https://www.unir.net/)
 * **Autor:** Cristian Alexis García Pumagualle (`cristianalexis.6204@comunidadunir.net`)
-* **Director de Tesis:** Fernando Antonio Rufo Jiménez
+* **Director de Tesis:** Dr. Iker Ramón Jusue Royal
 * **Zona Piloto y Ámbito de Aplicación:** Provincia de Chimborazo, Ecuador (10 cantones: Riobamba, Guano, Colta, Alausí, Guamote, Chambo, Pallatanga, Chunchi, Cumandá y Penipe)
 * **Versión Oficial SOTA Consagrada:** `v106.0.0 (Muestra Completa Provincial E2E, Secuencia Canónica de 7 Fases en San Andrés y Arquitectura FinOps Cloud)`
 
@@ -357,7 +357,7 @@ Si utilizas este software, modelo o metodología en investigaciones académicas 
   school       = {Universidad Internacional de La Rioja (UNIR)},
   year         = {2026},
   type         = {Trabajo Fin de M{\'a}ster},
-  advisor      = {Rufo Jim{\'e}nez, Fernando Antonio},
+  advisor      = {Jusue Royal, Iker Ram{\'o}n},
   url          = {https://github.com/cristianalexis6204/delimitacion-upas-chimborazo}
 }
 ```
