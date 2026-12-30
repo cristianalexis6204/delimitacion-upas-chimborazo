@@ -1,20 +1,14 @@
 cff-version: 1.2.0
 message: "Si utilizas este software, modelo o metodología, por favor cita este Trabajo Fin de Máster de la siguiente manera:"
-title: "Delimitación Automatizada de Unidades de Producción Agropecuaria mediante Segmentación Espectral, Filtros Morfológicos y Regularización Catastral LADM ISO 19152"
+title: "Reconstrucción y delimitación automatizada de parcelas agrícolas mediante filtros morfológicos e imágenes espectrales en la provincia de Chimborazo"
 authors:
   - family-names: "García Pumagualle"
     given-names: "Cristian Alexis"
     affiliation: "Universidad Internacional de La Rioja (UNIR)"
-thesis-type: "Trabajo Fin de Máster (TFM)"
-institution:
-  name: "Universidad Internacional de La Rioja (UNIR)"
-  department: "Escuela Superior de Ingeniería y Tecnología"
-advisor:
-  family-names: "Jusue Royal"
-  given-names: "Iker Ramón"
-year: 2026
 version: "v113.3.0"
 date-released: 2026-12-28
+license: MIT
+repository-code: "https://github.com/cristianalexis6204/delimitacion-upas-chimborazo"
 url: "https://github.com/cristianalexis6204/delimitacion-upas-chimborazo"
 keywords:
   - "Visión por Computador"
@@ -24,4 +18,16 @@ keywords:
   - "Segment Anything Model"
   - "Catastro Rural"
   - "FinOps Cloud"
-  - "Deep Learning"
+  - "Filtro de Meijering"
+preferred-citation:
+  type: generic
+  title: "Reconstrucción y delimitación automatizada de parcelas agrícolas mediante filtros morfológicos e imágenes espectrales en la provincia de Chimborazo"
+  authors:
+    - family-names: "García Pumagualle"
+      given-names: "Cristian Alexis"
+      affiliation: "Universidad Internacional de La Rioja (UNIR)"
+  year: 2027
+  institution:
+    name: "Universidad Internacional de La Rioja (UNIR)"
+  notes: "Trabajo Fin de Máster (Tipo 1: Piloto experimental), Máster Universitario en Inteligencia Artificial. Director: Dr. Iker Ramón Jusue Royal."
+  url: "https://github.com/cristianalexis6204/delimitacion-upas-chimborazo"
