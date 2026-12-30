@@ -4,7 +4,7 @@
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch 2.6](https://img.shields.io/badge/PyTorch-2.6%20CUDA%2012.4-EE4C2C?style=flat&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![LADM ISO 19152](https://img.shields.io/badge/Standard-LADM_ISO_19152%20(100%25)-059669?style=flat)](https://www.iso.org/standard/51206.html)
-[![Release: v106.0.0](https://img.shields.io/badge/Release-v106.0.0%20(Muestra%20Completa%20E2E%20%26%20FinOps)-10B981?style=flat)](https://github.com/cristianalexis6204/delimitacion-upas-chimborazo/releases)
+[![Release: v113.3.0](https://img.shields.io/badge/Release-v113.3.0%20(Predep%C3%B3sito%20Congelado)-10B981?style=flat)](https://github.com/cristianalexis6204/delimitacion-upas-chimborazo/releases)
 [![mIoU Ground Truth](https://img.shields.io/badge/mIoU_Real-83.6%25%20(Multi--Cantón)-22C55E?style=flat)](https://github.com/cristianalexis6204/delimitacion-upas-chimborazo)
 [![Boundary F1](https://img.shields.io/badge/Boundary_F1-92.4%25-10B981?style=flat)](https://github.com/cristianalexis6204/delimitacion-upas-chimborazo)
 [![Solape LADM](https://img.shields.io/badge/Solapamiento-0.000000%25%20(ISO_19152)-059669?style=flat)](https://github.com/cristianalexis6204/delimitacion-upas-chimborazo)
@@ -23,7 +23,21 @@
 * **Autor:** Cristian Alexis García Pumagualle (`cristianalexis.6204@comunidadunir.net`)
 * **Director de Tesis:** Dr. Iker Ramón Jusue Royal
 * **Zona Piloto y Ámbito de Aplicación:** Provincia de Chimborazo, Ecuador (10 cantones: Riobamba, Guano, Colta, Alausí, Guamote, Chambo, Pallatanga, Chunchi, Cumandá y Penipe)
-* **Versión Oficial SOTA Consagrada:** `v106.0.0 (Muestra Completa Provincial E2E, Secuencia Canónica de 7 Fases en San Andrés y Arquitectura FinOps Cloud)`
+* **Versión Congelada para Predepósito:** `v113.3.0_pulido_visual` (*Ensamble Multietapa LADM* — `621` UPAs puras, `95,3433 ha`, `LADM = 100,0 %`, `0,0 m²` solape intra e inter-capa) + ablación controlada `v113.4.0_preproc_ablation` (arquitectura de doble rama desacoplada). Referencia histórica preservada: `v105.0.0` / `v106.0.0`.
+
+---
+
+## ⭐ Cierre Congelado de Predepósito (`v113.3.0` + `v113.4.0`, Diciembre 2026)
+
+La versión final congelada para el **Predepósito Ordinario UNIR** integra dos avances clave sobre la base histórica (`v105.0.0` / `v106.0.0`):
+
+| Componente | Código | Resultados / Artefactos |
+| :--- | :--- | :--- |
+| **`v113.2.0` (`ensamble_natural`)** | [`src/v113_2/`](src/v113_2/) | Calpi `N=100` (*1-click* sin *bbox*): `M11` **`70,66 %` mIoU**, `78,32 %` Dice, `75,97 %` BF1, `27,24` vértices/predio ([`gate_ab_v113_2_report.json`](outputs/v113_2/gate_ab_v113_2_report.json)). |
+| **`v113.3.0` (`pulido_visual`)** | [`src/v113_3/`](src/v113_3/) | San Andrés `Q1–Q4`: **`621` UPAs puras (`95,3433 ha`, `34,44` vértices/UPA)**, **`LADM = 100,0 %`**, **`0,0 %`** solape intra-UPA, **`0,0 m²`** colisión inter-capa, **`0,0 m²`** solape intra-bosque (`526` polígonos), **`8,8411 km`** vías estratificadas (`4,2/2,2/1,2 m`, `0,0 m` cruce), `81` viviendas, `24` agro, `15` patios limpios, `407` cercos ([`san_andres_v113_3_pulido_8capas.gpkg`](outputs/v113_3/san_andres_v113_3_pulido_8capas.gpkg) y [`outputs/v113_3/figuras/`](outputs/v113_3/figuras/)). |
+| **`v113.4.0` (`preproc_ablation`)** | [`src/v113_4/`](src/v113_4/) | Ablación en Calpi (`N=100`, *1-click* SAM-HQ, RTX 3050): **`B0_rgb_raw` (`70,05 %` mIoU / `72,01 %` BF1)** supera a `B1_cielab_clahe` (`68,53 %`), `B2_cielab_clahe_bilat` (`67,42 %`) y `B3_b2_meijering_2x` (`69,33 %`, mejor `Dice=77,98 %`), validando la **arquitectura de doble rama desacoplada** ([`ablation_preproc_v113_4.json`](outputs/v113_4/ablation_preproc_v113_4.json)). |
+
+> **Nota de reproducibilidad:** Los dos regímenes de evaluación en Calpi se reportan por separado: el pipeline multietapa calibrado **`M7-Cal`** (`83,6 %` mIoU / `92,4 %` BF1) frente a la cota ciega ***1-click*** (`70,05–70,66 %` mIoU sin pista de escala ni *bounding box* del Ground Truth).
 
 ---
 

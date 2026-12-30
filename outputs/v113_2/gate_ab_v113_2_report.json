@@ -1,0 +1,248 @@
+{
+  "experimento": "v113.2.0_ensamble_natural",
+  "runtime_audit": {
+    "platform": "linux",
+    "gpu_name": "Tesla T4",
+    "vram_gb": 14.56,
+    "gpu_uuid": "GPU-ee8d9579-1293-ef2a-6276-6377753ad525",
+    "compute_capability": "7.5",
+    "torch_version": "2.14.1+cu130",
+    "cuda_version": "13.0",
+    "torch_dtype_used": "torch.float16",
+    "colab_release_tag": "release-colab-external-images_20261210-060101_RC00",
+    "started_utc": "2026-12-11T19:15:39.331763+00:00"
+  },
+  "sam3_probe": {
+    "sam3_1_hub_commit_sha": "daa63191845a41281374e725f4c9e51c7a824460",
+    "sam3_1_files_sample": [
+      ".gitattributes",
+      "LICENSE",
+      "README.md",
+      "assets/sam3.1_diagram.png",
+      "config.json",
+      "merges.txt",
+      "processor_config.json",
+      "sam3.1_multiplex.pt"
+    ],
+    "sam3_1_probe_exception": "OSError: facebook/sam3.1 does not appear to have a file named pytorch_model.bin or model.safetensors.",
+    "sam3_loaded": "facebook/sam3",
+    "sam3_loaded_commit_sha": "3c879f39826c281e95690f02c7821c4de09afae7"
+  },
+  "sam_hq": {
+    "path": "/content/drive/MyDrive/CURSOS Y CAPACITACIÓN PERSONAL/MASTER-INTELIGENCIA ARTIFICIAL/Aula Master IA/02_Segundo_Cuatrimestre/09_TFM/delimitacion-upas-chimborazo/data/models/sam_hq_vit_b.pth",
+    "size_bytes": 379335069,
+    "sha256": "14a9d662cd6f5a9c2dba6d40ab0058d88d287e4a18fd6fdc6ad5fb1a3fdeaa57"
+  },
+  "nb3_highzoom": {
+    "model_id": "gemini-nano-banana-3",
+    "nb3_tiles_loaded": 16,
+    "accepted_tiles": 16,
+    "discarded_tiles": 0,
+    "mean_drift_m": 0.405,
+    "nb3_api_calls_made": 0,
+    "nb3_cost_usd": 0.0,
+    "nb3_cache_manifest_sha256": "61796cb715bfa96eddd6e0a5ac69a64dd57c3b332282976f7c188333a0d58a70",
+    "tiles": [
+      {
+        "tile_id": "CIRC-Q1_r0_c0",
+        "drift_m": 0.387,
+        "accepted": true,
+        "from_cache": true,
+        "viv_px": 9304,
+        "agro_px": 2379
+      },
+      {
+        "tile_id": "CIRC-Q1_r0_c1",
+        "drift_m": 0.432,
+        "accepted": true,
+        "from_cache": true,
+        "viv_px": 2056,
+        "agro_px": 0
+      },
+      {
+        "tile_id": "CIRC-Q1_r1_c0",
+        "drift_m": 0.361,
+        "accepted": true,
+        "from_cache": true,
+        "viv_px": 6081,
+        "agro_px": 1938
+      },
+      {
+        "tile_id": "CIRC-Q1_r1_c1",
+        "drift_m": 0.417,
+        "accepted": true,
+        "from_cache": true,
+        "viv_px": 5448,
+        "agro_px": 0
+      },
+      {
+        "tile_id": "CIRC-Q2_r0_c0",
+        "drift_m": 0.41,
+        "accepted": true,
+        "from_cache": true,
+        "viv_px": 898,
+        "agro_px": 833
+      },
+      {
+        "tile_id": "CIRC-Q2_r0_c1",
+        "drift_m": 0.373,
+        "accepted": true,
+        "from_cache": true,
+        "viv_px": 19792,
+        "agro_px": 11729
+      },
+      {
+        "tile_id": "CIRC-Q2_r1_c0",
+        "drift_m": 0.41,
+        "accepted": true,
+        "from_cache": true,
+        "viv_px": 4065,
+        "agro_px": 150
+      },
+      {
+        "tile_id": "CIRC-Q2_r1_c1",
+        "drift_m": 0.435,
+        "accepted": true,
+        "from_cache": true,
+        "viv_px": 2630,
+        "agro_px": 574
+      },
+      {
+        "tile_id": "CIRC-Q3_r0_c0",
+        "drift_m": 0.373,
+        "accepted": true,
+        "from_cache": true,
+        "viv_px": 8819,
+        "agro_px": 1746
+      },
+      {
+        "tile_id": "CIRC-Q3_r0_c1",
+        "drift_m": 0.394,
+        "accepted": true,
+        "from_cache": true,
+        "viv_px": 4212,
+        "agro_px": 647
+      },
+      {
+        "tile_id": "CIRC-Q3_r1_c0",
+        "drift_m": 0.412,
+        "accepted": true,
+        "from_cache": true,
+        "viv_px": 7519,
+        "agro_px": 1957
+      },
+      {
+        "tile_id": "CIRC-Q3_r1_c1",
+        "drift_m": 0.411,
+        "accepted": true,
+        "from_cache": true,
+        "viv_px": 1729,
+        "agro_px": 0
+      },
+      {
+        "tile_id": "CIRC-Q4_r0_c0",
+        "drift_m": 0.39,
+        "accepted": true,
+        "from_cache": true,
+        "viv_px": 3296,
+        "agro_px": 0
+      },
+      {
+        "tile_id": "CIRC-Q4_r0_c1",
+        "drift_m": 0.434,
+        "accepted": true,
+        "from_cache": true,
+        "viv_px": 913,
+        "agro_px": 0
+      },
+      {
+        "tile_id": "CIRC-Q4_r1_c0",
+        "drift_m": 0.423,
+        "accepted": true,
+        "from_cache": true,
+        "viv_px": 2658,
+        "agro_px": 646
+      },
+      {
+        "tile_id": "CIRC-Q4_r1_c1",
+        "drift_m": 0.419,
+        "accepted": true,
+        "from_cache": true,
+        "viv_px": 1063,
+        "agro_px": 135
+      }
+    ]
+  },
+  "gate_a_calpi": {
+    "M7_Cal_point": {
+      "mIoU": 70.29,
+      "Dice": 77.76,
+      "BF1": 75.26,
+      "Precision": 76.3,
+      "Recall": 92.68,
+      "vertices_promedio": 183.99,
+      "FPS": 2.03
+    },
+    "M8_SAM3_point": {
+      "mIoU": 69.42,
+      "Dice": 78.42,
+      "BF1": 73.53,
+      "Precision": 76.53,
+      "Recall": 90.16,
+      "vertices_promedio": 143.34,
+      "FPS": 5.26
+    },
+    "v113_2_samhq_arcnode": {
+      "mIoU": 70.28,
+      "Dice": 77.75,
+      "BF1": 75.43,
+      "Precision": 76.53,
+      "Recall": 92.39,
+      "vertices_promedio": 28.61,
+      "FPS": 1.98
+    },
+    "M11_v113_2_ensamble": {
+      "mIoU": 70.66,
+      "Dice": 78.32,
+      "BF1": 75.97,
+      "Precision": 77.25,
+      "Recall": 91.61,
+      "vertices_promedio": 27.24,
+      "FPS": 1.43
+    },
+    "zeros_count": 0,
+    "winner_counts": {
+      "samhq": 42,
+      "sam3": 27,
+      "consensus": 31
+    },
+    "used_sam3_pct": 58.0
+  },
+  "gate_b_san_andres": {
+    "invalid_geoms_before_make_valid": 0,
+    "total_upas_puras": 623,
+    "area_total_ha": 96.7784,
+    "vertices_promedio_upas": 34.5,
+    "LADM_pct": 100.0,
+    "overlap_intra_pct": 0.0,
+    "colision_viviendas_m2": 0.0,
+    "colision_agro_m2": 0.0,
+    "colision_patios_m2": 0.0,
+    "colision_bosques_riparia_m2": 0.0,
+    "colision_vivienda_agro_m2": 0.0,
+    "vias_cruce_m": 0.0,
+    "total_road_km": 8.8411,
+    "total_cercos_km": 10.6521,
+    "bosques_interiors_preserved": 13,
+    "counts": {
+      "viviendas": 81,
+      "agro": 24,
+      "patios": 18,
+      "cercos": 407,
+      "bosques": 496,
+      "vias": 53,
+      "upas": 623
+    }
+  },
+  "figuras_count": 17
+}

@@ -1,0 +1,104 @@
+{
+  "dupla_capa08_ensamble_maestro_cuadrante_1.jpg": {
+    "sha256": "16847f5ee6a6d37317ad85e407011a60cb2b047a22dec662504c52d67106a58d",
+    "width_px": 1677,
+    "height_px": 1850,
+    "size_bytes": 1143627
+  },
+  "dupla_capa07_upas_agricolas_cuadrante_1.jpg": {
+    "sha256": "1e6d2779f8d70eaea4e9bb85a6e5e896f510e36f0546c87791a6931eb0361c0e",
+    "width_px": 1677,
+    "height_px": 1765,
+    "size_bytes": 1098919
+  },
+  "dupla_capa08_ensamble_maestro_cuadrante_2.jpg": {
+    "sha256": "8de66a7b27cd7aa2b9b79a855440b999658016f40de8eb10b07a9b04aec76e0a",
+    "width_px": 1677,
+    "height_px": 1850,
+    "size_bytes": 1141490
+  },
+  "dupla_capa07_upas_agricolas_cuadrante_2.jpg": {
+    "sha256": "fd0af99be387a9d42d22a4caf347eb665f8d07dfa60a7c99a18bce6f034f6666",
+    "width_px": 1677,
+    "height_px": 1765,
+    "size_bytes": 1089634
+  },
+  "dupla_capa08_ensamble_maestro_cuadrante_3.jpg": {
+    "sha256": "92cede49bbdde1fc50b1818e06b69203ad023376da1e33e4972c36c185279205",
+    "width_px": 1677,
+    "height_px": 1850,
+    "size_bytes": 1030544
+  },
+  "dupla_capa07_upas_agricolas_cuadrante_3.jpg": {
+    "sha256": "0e6e2bb9a5693acaee5d30092c3b2a7b1d04464304a0a97eed3528e839e94734",
+    "width_px": 1677,
+    "height_px": 1765,
+    "size_bytes": 974192
+  },
+  "dupla_capa08_ensamble_maestro_cuadrante_4.jpg": {
+    "sha256": "5d16a0d94c87adc13e1fd8804197ea4cad86210b8281169dee63965e024a77f8",
+    "width_px": 1677,
+    "height_px": 1850,
+    "size_bytes": 1162330
+  },
+  "dupla_capa07_upas_agricolas_cuadrante_4.jpg": {
+    "sha256": "5313aa97861fd6ae5b816116c6cd00578f61dcd91f12fcb8b85653947aa0634c",
+    "width_px": 1677,
+    "height_px": 1765,
+    "size_bytes": 1114648
+  },
+  "dupla_01_viviendas_ladm_Q3_zoom250m.jpg": {
+    "sha256": "9a842cbd054aa4de8ab2d5af7b46c8be97ec4310db32bff5878bbbdbe66ae99c",
+    "width_px": 2207,
+    "height_px": 1213,
+    "size_bytes": 675800
+  },
+  "dupla_02_galpones_e_invernaderos_Q1_zoom250m.jpg": {
+    "sha256": "86f9312a4407e8db4399b414870f3a2fe3e9f71030e19418a47d04e8c95ccaf6",
+    "width_px": 2282,
+    "height_px": 1213,
+    "size_bytes": 634907
+  },
+  "dupla_03_patios_y_eras_Q1_zoom250m.jpg": {
+    "sha256": "70427952cdcdb9b86dfa0799002c33723d96e05cb84e431215671ec9fab4c1f1",
+    "width_px": 2207,
+    "height_px": 1213,
+    "size_bytes": 609391
+  },
+  "dupla_04_cercos_vivos_tof_Q1_zoom250m.jpg": {
+    "sha256": "33c91245b1e30c01e875bdc543b434941421e311de3c6e07911d7ecbc0097a8b",
+    "width_px": 2251,
+    "height_px": 1213,
+    "size_bytes": 659773
+  },
+  "dupla_05_bosques_y_quebradas_Q1_zoom250m.jpg": {
+    "sha256": "800e42b7990d7df734a933a0c42737a46190d2e5987f5faba36ddab1d84839c8",
+    "width_px": 2207,
+    "height_px": 1213,
+    "size_bytes": 752140
+  },
+  "dupla_06_red_vial_lpis_Q3_zoom250m.jpg": {
+    "sha256": "7c7484dff6fc27db4087841b503f01806cccf6c039ed93fe9b7e8e081834d688",
+    "width_px": 2291,
+    "height_px": 1213,
+    "size_bytes": 650395
+  },
+  "v113_3_comparativa_q1_v105_vs_v113_2_vs_v113_3.png": {
+    "sha256": "bd7c56f55cbcda3ef26602756cd76f9abded7b03e7dd0162b9823ff0698f567b",
+    "width_px": 3260,
+    "height_px": 1070,
+    "size_bytes": 4135866
+  },
+  "v113_3_comparativa_q2_terrazas_v105_vs_v113_2_vs_v113_3.png": {
+    "sha256": "73b7cfbe75e264c799a7360fe4a70ca2d2b79e66362876dae2e6aa88f1f779bc",
+    "width_px": 3260,
+    "height_px": 1070,
+    "size_bytes": 4111751
+  },
+  "v113_3_ablacion_m7_a_m11.png": {
+    "sha256": "15170814d382b69286b3ed1d587e8b1ae0a98478b6fd664ca0efbb96155c91b1",
+    "width_px": 2221,
+    "height_px": 1184,
+    "size_bytes": 134428
+  }
+}

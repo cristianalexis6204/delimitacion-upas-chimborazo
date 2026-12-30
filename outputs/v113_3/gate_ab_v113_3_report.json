@@ -1,0 +1,80 @@
+{
+  "experimento": "v113.3.0_pulido_visual",
+  "base": "v113.2.0_ensamble_natural",
+  "vertex_ai_cost_usd": 0.0,
+  "gate_a_calpi_heredado_v113_2": {
+    "M7_Cal_point": {
+      "mIoU": 70.29,
+      "Dice": 77.76,
+      "BF1": 75.26,
+      "Precision": 76.3,
+      "Recall": 92.68,
+      "vertices_promedio": 183.99,
+      "FPS": 2.03
+    },
+    "M8_SAM3_point": {
+      "mIoU": 69.42,
+      "Dice": 78.42,
+      "BF1": 73.53,
+      "Precision": 76.53,
+      "Recall": 90.16,
+      "vertices_promedio": 143.34,
+      "FPS": 5.26
+    },
+    "v113_2_samhq_arcnode": {
+      "mIoU": 70.28,
+      "Dice": 77.75,
+      "BF1": 75.43,
+      "Precision": 76.53,
+      "Recall": 92.39,
+      "vertices_promedio": 28.61,
+      "FPS": 1.98
+    },
+    "M11_v113_2_ensamble": {
+      "mIoU": 70.66,
+      "Dice": 78.32,
+      "BF1": 75.97,
+      "Precision": 77.25,
+      "Recall": 91.61,
+      "vertices_promedio": 27.24,
+      "FPS": 1.43
+    },
+    "zeros_count": 0,
+    "winner_counts": {
+      "samhq": 42,
+      "sam3": 27,
+      "consensus": 31
+    },
+    "used_sam3_pct": 58.0
+  },
+  "gate_b_san_andres": {
+    "invalid_geoms_before_make_valid": 0,
+    "total_upas_puras": 621,
+    "area_total_ha": 95.3433,
+    "area_descontada_vias_ha": 6.011,
+    "vertices_promedio_upas": 34.44,
+    "LADM_pct": 100.0,
+    "overlap_intra_upa_pct": 0.0,
+    "bosques_intra_overlap_antes_m2": 126711.9461,
+    "bosques_intra_overlap_despues_m2": 0.0,
+    "patios_rechazados_arcen": 3,
+    "colision_viviendas_m2": 0.0,
+    "colision_agro_m2": 0.0,
+    "colision_patios_m2": 0.0,
+    "colision_bosques_riparia_m2": 0.0,
+    "vias_cruce_m": 0.0,
+    "total_road_km": 8.8411,
+    "total_cercos_km": 10.6521,
+    "bosques_interiors_preserved": 11,
+    "counts": {
+      "viviendas": 81,
+      "agro": 24,
+      "patios": 15,
+      "cercos": 407,
+      "bosques": 526,
+      "vias": 53,
+      "upas": 621
+    }
+  },
+  "figuras_count": 17
+}

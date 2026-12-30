@@ -28,8 +28,22 @@ from unified_academic_style import (
 
 set_academic_style()
 
+BASE_REPO = pathlib.Path(__file__).resolve().parents[4] if len(pathlib.Path(__file__).resolve().parents) > 4 else pathlib.Path(__file__).resolve().parents[1]
 DATA_DIR = pathlib.Path(__file__).resolve().parent.parent / 'data_v106'
+if not DATA_DIR.exists():
+    alt_data = BASE_REPO / '06_Codigo_y_Experimentos' / 'experimentos' / 'v106.0.0_muestra_completa_e2e' / 'data_v106'
+    if alt_data.exists():
+        DATA_DIR = alt_data
+
 CARTOGRAFIA_DIR = pathlib.Path(__file__).resolve().parents[3] / 'data' / 'cartografia'
+if not CARTOGRAFIA_DIR.exists():
+    for _cand in [
+        pathlib.Path(__file__).resolve().parents[1] / 'data' / 'cartografia',
+        BASE_REPO / 'delimitacion-upas-chimborazo' / 'data' / 'cartografia',
+    ]:
+        if _cand.exists():
+            CARTOGRAFIA_DIR = _cand
+            break
 EXP_FIGS_DIR = pathlib.Path(__file__).resolve().parent.parent / 'figuras_tfm'
 
 CANTON_CLEAN_MAP = {
@@ -89,13 +103,13 @@ def generate_mapa_estudio_provincial(out_path):
     
     gdf_neighbors.plot(ax=ax, facecolor='#E2E8F0', edgecolor='#A0AEC0', lw=0.9, alpha=0.45, zorder=2)
     
-    # Etiquetas de provincias vecinas
+    # Etiquetas de provincias vecinas (todas con ortografía tildada y dentro del encuadre)
     lbl_neighbors = {
         'TUNGURAHUA': (-78.55, -1.37),
         'BOLÍVAR': (-79.15, -1.65),
         'GUAYAS': (-79.28, -2.15),
         'CAÑAR': (-78.95, -2.48),
-        'MORONA SANTIAGO': (-78.30, -2.10)
+        'MORONA\nSANTIAGO': (-78.40, -2.14)
     }
     for name, (lx, ly) in lbl_neighbors.items():
         ax.text(lx, ly, name, fontsize=8.0, fontweight='bold', fontstyle='italic', color='#718096',
@@ -113,8 +127,8 @@ def generate_mapa_estudio_provincial(out_path):
         # Etiqueta cantonal
         rep = geom.representative_point()
         canton_label_pos = {
-            'Guano': (-78.68, -1.55), 'Riobamba': (-78.65, -1.70), 'Chambo': (-78.54, -1.73),
-            'Colta': (-78.80, -1.74), 'Cumandá': (-79.13, -2.20), 'Chunchi': (-78.92, -2.31),
+            'Guano': (-78.68, -1.55), 'Riobamba': (-78.62, -1.70), 'Chambo': (-78.54, -1.73),
+            'Colta': (-78.82, -1.74), 'Cumandá': (-79.13, -2.20), 'Chunchi': (-78.92, -2.31),
             'Alausí': (-78.82, -2.20), 'Guamote': (-78.70, -1.97), 'Pallatanga': (-78.96, -2.00), 'Penipe': (-78.48, -1.56)
         }
         pos = canton_label_pos.get(c_clean, (rep.x, rep.y))
@@ -122,15 +136,39 @@ def generate_mapa_estudio_provincial(out_path):
                 ha='center', va='center',
                 path_effects=[patheffects.withStroke(linewidth=2.5, foreground='white')], zorder=5)
 
-    # 4. Destacar el Núcleo Piloto de San Andrés (Cantón Guano)
+    # 4. Marcadores de las 4 Parroquias Piloto + Núcleo de Calibración Intensiva San Andrés
+    pilotos_cfg = [
+        ("San Andrés", -78.7524, -1.5282, (-78.84, -1.51)),
+        ("Calpi",      -78.7440, -1.6106, (-78.85, -1.60)),
+        ("Licán",      -78.7061, -1.6442, (-78.81, -1.66)),
+        ("Columbe",    -78.7611, -1.8499, (-78.85, -1.86)),
+    ]
+    for p_name, px, py, (tx, ty) in pilotos_cfg:
+        ax.plot(px, py, marker='o', markersize=7.0, color='#1D4ED8',
+                markeredgecolor='white', markeredgewidth=1.2, zorder=9)
+        ax.annotate(
+            p_name, xy=(px, py), xytext=(tx, ty),
+            fontsize=7.6, fontweight='bold', color='#1E3A8A', ha='center', va='center',
+            bbox=dict(boxstyle='round,pad=0.18', facecolor='#EFF6FF', edgecolor='#93C5FD', lw=0.8),
+            arrowprops=dict(arrowstyle='-', color='#1D4ED8', lw=0.9),
+            zorder=10,
+        )
+
     san_andres_pt = Point(-78.6940, -1.6035)
     circle_sa = san_andres_pt.buffer(0.045)
     gpd.GeoSeries([circle_sa]).plot(ax=ax, facecolor='none', edgecolor='#C53030', lw=2.0, linestyle='--', zorder=8)
-    ax.plot(san_andres_pt.x, san_andres_pt.y, marker='*', markersize=14, color='#E53E3E', markeredgecolor='white', markeredgewidth=1.2, zorder=9)
-    ax.text(-78.61, -1.605, "PILOTO SAN ANDRÉS\n(Núcleo de Calibración 568 UPAs / 89.4 ha)",
-            fontsize=8.0, fontweight='bold', color='#9B2C2C',
+    ax.plot(san_andres_pt.x, san_andres_pt.y, marker='*', markersize=14, color='#E53E3E', markeredgecolor='white', markeredgewidth=1.2, zorder=10)
+    ax.text(-78.61, -1.605, "PILOTO SAN ANDRÉS\n(Núcleo de Calibración: 621 UPAs / 95,3 ha)",
+            fontsize=7.8, fontweight='bold', color='#9B2C2C',
             bbox=dict(boxstyle='round,pad=0.25', facecolor='#FFF5F5', edgecolor='#FEB2B2', lw=0.9),
-            path_effects=[patheffects.withStroke(linewidth=2.0, foreground='white')], zorder=10)
+            path_effects=[patheffects.withStroke(linewidth=2.0, foreground='white')], zorder=11)
+
+    import matplotlib.lines as mlines
+    leg_p = [
+        mlines.Line2D([], [], color='#1D4ED8', marker='o', linestyle='None', markersize=6.5, label='Parroquias piloto (Calpi, San Andrés, Licán, Columbe)'),
+        mlines.Line2D([], [], color='#E53E3E', marker='*', linestyle='--', lw=1.4, markersize=10, label='Núcleo de calibración intensiva (San Andrés)'),
+    ]
+    ax.legend(handles=leg_p, loc='upper right', frameon=True, facecolor='#FFFFFF', edgecolor='#CBD5E0', framealpha=0.94, fontsize=7.4)
 
     # 5. Encuadre, Canevá y Escala
     minx, miny, maxx, maxy = -79.35, -2.58, -78.25, -1.35
@@ -140,7 +178,7 @@ def generate_mapa_estudio_provincial(out_path):
     
     # Barra de escala métrica: 25 km ~ 0.225 grados
     deg_25km = 25.0 / 111.0
-    draw_scale_bar(ax, minx + 0.05, maxy - 0.09, deg_25km, "12.5", "25 km", fontsize=8.0)
+    draw_scale_bar(ax, minx + 0.05, maxy - 0.09, deg_25km, "12,5", "25 km", fontsize=8.0)
     draw_north_arrow(ax, minx + 0.05 + deg_25km + 0.08, maxy - 0.085, size=0.045, fontsize=8.5)
     
     # 6. Inset Nacional de Ecuador
@@ -213,7 +251,7 @@ def generate_mapa_zonificacion_exclusion(out_path):
     ax.set_ylabel("Latitud Sur (WGS 84 / Grados Decimales)", fontweight='bold', labelpad=6)
     
     deg_25km = 25.0 / 111.0
-    draw_scale_bar(ax, minx + 0.05, maxy - 0.09, deg_25km, "12.5", "25 km", fontsize=8.0)
+    draw_scale_bar(ax, minx + 0.05, maxy - 0.09, deg_25km, "12,5", "25 km", fontsize=8.0)
     draw_north_arrow(ax, minx + 0.05 + deg_25km + 0.08, maxy - 0.085, size=0.045, fontsize=8.5)
     
     # Leyenda personalizada limpia

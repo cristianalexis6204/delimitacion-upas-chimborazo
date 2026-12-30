@@ -1,0 +1,44 @@
+{
+  "edificaciones_origen": {
+    "viv_v105": 79,
+    "viv_sam3": 2,
+    "viv_nb3": 16,
+    "viv_nb3_rej": 246,
+    "agro_v105": 21,
+    "agro_sam3": 1,
+    "agro_nb3": 2,
+    "agro_nb3_rej": 37
+  },
+  "sam3_upa_metrics": {
+    "sam3_orphans_rescued": 30,
+    "sam3_macros_split": 0,
+    "sam3_consensus_boosted": 106
+  },
+  "area_descontada_vias_ha": 2.1076,
+  "san_andres_disk_audit": {
+    "invalid_geoms_before_make_valid": 0,
+    "total_upas_puras": 623,
+    "area_total_ha": 96.7784,
+    "vertices_promedio_upas": 34.5,
+    "LADM_pct": 100.0,
+    "overlap_intra_pct": 0.0,
+    "colision_viviendas_m2": 0.0,
+    "colision_agro_m2": 0.0,
+    "colision_patios_m2": 0.0,
+    "colision_bosques_riparia_m2": 0.0,
+    "colision_vivienda_agro_m2": 0.0,
+    "vias_cruce_m": 0.0,
+    "total_road_km": 8.8411,
+    "total_cercos_km": 10.6521,
+    "bosques_interiors_preserved": 13,
+    "counts": {
+      "viviendas": 81,
+      "agro": 24,
+      "patios": 18,
+      "cercos": 407,
+      "bosques": 496,
+      "vias": 53,
+      "upas": 623
+    }
+  }
+}
